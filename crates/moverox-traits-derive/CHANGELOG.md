@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.4](https://github.com/0xangelo/moverox/compare/moverox-traits-derive-v0.1.3...moverox-traits-derive-v0.1.4)
+
+### ⛰️ Features
+
+- *(deps)* Update public-api requirement from 0.51 to 0.53 - ([f88247e](https://github.com/0xangelo/moverox/commit/f88247e6c6c76df7823d43ad7d6940fdb90230a4))
+
+
 ## [0.1.2](https://github.com/0xangelo/moverox/compare/moverox-traits-derive-v0.1.1...moverox-traits-derive-v0.1.2)
 
 ### 🐛 Bug Fixes
