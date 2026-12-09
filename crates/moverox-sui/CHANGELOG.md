@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.0](https://github.com/0xangelo/moverox/compare/moverox-sui-v0.4.0...moverox-sui-v0.5.0)
+
+### ⛰️ Features
+
+- *(deps)* [**breaking**] Update sui-sdk-types requirement from 0.4.0 to 0.5.0 ([#116](https://github.com/0xangelo/moverox/pull/116)) - ([9283878](https://github.com/0xangelo/moverox/commit/9283878192a9a323f4346bd92e4f9545861f8dad))
+- *(deps)* Update public-api requirement from 0.51 to 0.53 - ([f88247e](https://github.com/0xangelo/moverox/commit/f88247e6c6c76df7823d43ad7d6940fdb90230a4))
+
+### 🧪 Testing
+
+- *(api)* Refresh public-api snapshots - ([34b23e5](https://github.com/0xangelo/moverox/commit/34b23e59dba365e0f56c8630dcffa6c5a2531149))
+
+
 ## [0.4.0](https://github.com/0xangelo/moverox/compare/moverox-sui-v0.3.2...moverox-sui-v0.4.0)
 
 ### ⛰️ Features

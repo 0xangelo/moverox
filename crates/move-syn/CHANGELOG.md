@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.10](https://github.com/0xangelo/moverox/compare/move-syn-v0.0.9...move-syn-v0.0.10)
+
+### ⛰️ Features
+
+- *(deps)* Update public-api requirement from 0.51 to 0.53 - ([f88247e](https://github.com/0xangelo/moverox/commit/f88247e6c6c76df7823d43ad7d6940fdb90230a4))
+
+### 🧪 Testing
+
+- *(api)* Refresh public-api snapshots - ([34b23e5](https://github.com/0xangelo/moverox/commit/34b23e59dba365e0f56c8630dcffa6c5a2531149))
+
+
 ## [0.0.9](https://github.com/0xangelo/moverox/compare/move-syn-v0.0.8...move-syn-v0.0.9)
 
 ### 🐛 Bug Fixes
