@@ -15,9 +15,9 @@ pub fn move_syn::kw::As::as_ref(&self) -> &str
 impl core::default::Default for move_syn::kw::As
 pub fn move_syn::kw::As::default() -> Self
 impl unsynn::Parser for move_syn::kw::As
-pub fn move_syn::kw::As::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::kw::As::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::kw::As
-pub fn move_syn::kw::As::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::kw::As::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::kw::Const(_)
 impl move_syn::kw::Const
 pub fn move_syn::kw::Const::as_str(&self) -> &str
@@ -28,9 +28,9 @@ pub fn move_syn::kw::Const::as_ref(&self) -> &str
 impl core::default::Default for move_syn::kw::Const
 pub fn move_syn::kw::Const::default() -> Self
 impl unsynn::Parser for move_syn::kw::Const
-pub fn move_syn::kw::Const::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::kw::Const::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::kw::Const
-pub fn move_syn::kw::Const::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::kw::Const::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::kw::Copy(_)
 impl move_syn::kw::Copy
 pub fn move_syn::kw::Copy::as_str(&self) -> &str
@@ -41,9 +41,9 @@ pub fn move_syn::kw::Copy::as_ref(&self) -> &str
 impl core::default::Default for move_syn::kw::Copy
 pub fn move_syn::kw::Copy::default() -> Self
 impl unsynn::Parser for move_syn::kw::Copy
-pub fn move_syn::kw::Copy::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::kw::Copy::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::kw::Copy
-pub fn move_syn::kw::Copy::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::kw::Copy::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::kw::Drop(_)
 impl move_syn::kw::Drop
 pub fn move_syn::kw::Drop::as_str(&self) -> &str
@@ -54,9 +54,9 @@ pub fn move_syn::kw::Drop::as_ref(&self) -> &str
 impl core::default::Default for move_syn::kw::Drop
 pub fn move_syn::kw::Drop::default() -> Self
 impl unsynn::Parser for move_syn::kw::Drop
-pub fn move_syn::kw::Drop::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::kw::Drop::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::kw::Drop
-pub fn move_syn::kw::Drop::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::kw::Drop::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::kw::Entry(_)
 impl move_syn::kw::Entry
 pub fn move_syn::kw::Entry::as_str(&self) -> &str
@@ -67,9 +67,9 @@ pub fn move_syn::kw::Entry::as_ref(&self) -> &str
 impl core::default::Default for move_syn::kw::Entry
 pub fn move_syn::kw::Entry::default() -> Self
 impl unsynn::Parser for move_syn::kw::Entry
-pub fn move_syn::kw::Entry::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::kw::Entry::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::kw::Entry
-pub fn move_syn::kw::Entry::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::kw::Entry::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::kw::Enum(_)
 impl move_syn::kw::Enum
 pub fn move_syn::kw::Enum::as_str(&self) -> &str
@@ -80,9 +80,9 @@ pub fn move_syn::kw::Enum::as_ref(&self) -> &str
 impl core::default::Default for move_syn::kw::Enum
 pub fn move_syn::kw::Enum::default() -> Self
 impl unsynn::Parser for move_syn::kw::Enum
-pub fn move_syn::kw::Enum::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::kw::Enum::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::kw::Enum
-pub fn move_syn::kw::Enum::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::kw::Enum::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::kw::Friend(_)
 impl move_syn::kw::Friend
 pub fn move_syn::kw::Friend::as_str(&self) -> &str
@@ -93,9 +93,9 @@ pub fn move_syn::kw::Friend::as_ref(&self) -> &str
 impl core::default::Default for move_syn::kw::Friend
 pub fn move_syn::kw::Friend::default() -> Self
 impl unsynn::Parser for move_syn::kw::Friend
-pub fn move_syn::kw::Friend::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::kw::Friend::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::kw::Friend
-pub fn move_syn::kw::Friend::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::kw::Friend::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::kw::Fun(_)
 impl move_syn::kw::Fun
 pub fn move_syn::kw::Fun::as_str(&self) -> &str
@@ -106,9 +106,9 @@ pub fn move_syn::kw::Fun::as_ref(&self) -> &str
 impl core::default::Default for move_syn::kw::Fun
 pub fn move_syn::kw::Fun::default() -> Self
 impl unsynn::Parser for move_syn::kw::Fun
-pub fn move_syn::kw::Fun::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::kw::Fun::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::kw::Fun
-pub fn move_syn::kw::Fun::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::kw::Fun::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::kw::Has(_)
 impl move_syn::kw::Has
 pub fn move_syn::kw::Has::as_str(&self) -> &str
@@ -119,9 +119,9 @@ pub fn move_syn::kw::Has::as_ref(&self) -> &str
 impl core::default::Default for move_syn::kw::Has
 pub fn move_syn::kw::Has::default() -> Self
 impl unsynn::Parser for move_syn::kw::Has
-pub fn move_syn::kw::Has::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::kw::Has::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::kw::Has
-pub fn move_syn::kw::Has::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::kw::Has::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::kw::Key(_)
 impl move_syn::kw::Key
 pub fn move_syn::kw::Key::as_str(&self) -> &str
@@ -132,9 +132,9 @@ pub fn move_syn::kw::Key::as_ref(&self) -> &str
 impl core::default::Default for move_syn::kw::Key
 pub fn move_syn::kw::Key::default() -> Self
 impl unsynn::Parser for move_syn::kw::Key
-pub fn move_syn::kw::Key::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::kw::Key::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::kw::Key
-pub fn move_syn::kw::Key::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::kw::Key::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::kw::Macro(_)
 impl move_syn::kw::Macro
 pub fn move_syn::kw::Macro::as_str(&self) -> &str
@@ -145,9 +145,9 @@ pub fn move_syn::kw::Macro::as_ref(&self) -> &str
 impl core::default::Default for move_syn::kw::Macro
 pub fn move_syn::kw::Macro::default() -> Self
 impl unsynn::Parser for move_syn::kw::Macro
-pub fn move_syn::kw::Macro::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::kw::Macro::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::kw::Macro
-pub fn move_syn::kw::Macro::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::kw::Macro::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::kw::Module(_)
 impl move_syn::kw::Module
 pub fn move_syn::kw::Module::as_str(&self) -> &str
@@ -158,9 +158,9 @@ pub fn move_syn::kw::Module::as_ref(&self) -> &str
 impl core::default::Default for move_syn::kw::Module
 pub fn move_syn::kw::Module::default() -> Self
 impl unsynn::Parser for move_syn::kw::Module
-pub fn move_syn::kw::Module::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::kw::Module::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::kw::Module
-pub fn move_syn::kw::Module::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::kw::Module::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::kw::Mut(_)
 impl move_syn::kw::Mut
 pub fn move_syn::kw::Mut::as_str(&self) -> &str
@@ -171,9 +171,9 @@ pub fn move_syn::kw::Mut::as_ref(&self) -> &str
 impl core::default::Default for move_syn::kw::Mut
 pub fn move_syn::kw::Mut::default() -> Self
 impl unsynn::Parser for move_syn::kw::Mut
-pub fn move_syn::kw::Mut::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::kw::Mut::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::kw::Mut
-pub fn move_syn::kw::Mut::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::kw::Mut::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::kw::Native(_)
 impl move_syn::kw::Native
 pub fn move_syn::kw::Native::as_str(&self) -> &str
@@ -184,9 +184,9 @@ pub fn move_syn::kw::Native::as_ref(&self) -> &str
 impl core::default::Default for move_syn::kw::Native
 pub fn move_syn::kw::Native::default() -> Self
 impl unsynn::Parser for move_syn::kw::Native
-pub fn move_syn::kw::Native::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::kw::Native::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::kw::Native
-pub fn move_syn::kw::Native::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::kw::Native::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::kw::Package(_)
 impl move_syn::kw::Package
 pub fn move_syn::kw::Package::as_str(&self) -> &str
@@ -197,9 +197,9 @@ pub fn move_syn::kw::Package::as_ref(&self) -> &str
 impl core::default::Default for move_syn::kw::Package
 pub fn move_syn::kw::Package::default() -> Self
 impl unsynn::Parser for move_syn::kw::Package
-pub fn move_syn::kw::Package::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::kw::Package::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::kw::Package
-pub fn move_syn::kw::Package::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::kw::Package::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::kw::Phantom(_)
 impl move_syn::kw::Phantom
 pub fn move_syn::kw::Phantom::as_str(&self) -> &str
@@ -210,9 +210,9 @@ pub fn move_syn::kw::Phantom::as_ref(&self) -> &str
 impl core::default::Default for move_syn::kw::Phantom
 pub fn move_syn::kw::Phantom::default() -> Self
 impl unsynn::Parser for move_syn::kw::Phantom
-pub fn move_syn::kw::Phantom::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::kw::Phantom::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::kw::Phantom
-pub fn move_syn::kw::Phantom::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::kw::Phantom::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::kw::Public(_)
 impl move_syn::kw::Public
 pub fn move_syn::kw::Public::as_str(&self) -> &str
@@ -223,9 +223,9 @@ pub fn move_syn::kw::Public::as_ref(&self) -> &str
 impl core::default::Default for move_syn::kw::Public
 pub fn move_syn::kw::Public::default() -> Self
 impl unsynn::Parser for move_syn::kw::Public
-pub fn move_syn::kw::Public::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::kw::Public::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::kw::Public
-pub fn move_syn::kw::Public::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::kw::Public::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::kw::Store(_)
 impl move_syn::kw::Store
 pub fn move_syn::kw::Store::as_str(&self) -> &str
@@ -236,9 +236,9 @@ pub fn move_syn::kw::Store::as_ref(&self) -> &str
 impl core::default::Default for move_syn::kw::Store
 pub fn move_syn::kw::Store::default() -> Self
 impl unsynn::Parser for move_syn::kw::Store
-pub fn move_syn::kw::Store::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::kw::Store::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::kw::Store
-pub fn move_syn::kw::Store::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::kw::Store::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::kw::Struct(_)
 impl move_syn::kw::Struct
 pub fn move_syn::kw::Struct::as_str(&self) -> &str
@@ -249,9 +249,9 @@ pub fn move_syn::kw::Struct::as_ref(&self) -> &str
 impl core::default::Default for move_syn::kw::Struct
 pub fn move_syn::kw::Struct::default() -> Self
 impl unsynn::Parser for move_syn::kw::Struct
-pub fn move_syn::kw::Struct::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::kw::Struct::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::kw::Struct
-pub fn move_syn::kw::Struct::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::kw::Struct::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::kw::Use(_)
 impl move_syn::kw::Use
 pub fn move_syn::kw::Use::as_str(&self) -> &str
@@ -262,9 +262,9 @@ pub fn move_syn::kw::Use::as_ref(&self) -> &str
 impl core::default::Default for move_syn::kw::Use
 pub fn move_syn::kw::Use::default() -> Self
 impl unsynn::Parser for move_syn::kw::Use
-pub fn move_syn::kw::Use::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::kw::Use::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::kw::Use
-pub fn move_syn::kw::Use::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::kw::Use::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::kw::Vector(_)
 impl move_syn::kw::Vector
 pub fn move_syn::kw::Vector::as_str(&self) -> &str
@@ -275,34 +275,34 @@ pub fn move_syn::kw::Vector::as_ref(&self) -> &str
 impl core::default::Default for move_syn::kw::Vector
 pub fn move_syn::kw::Vector::default() -> Self
 impl unsynn::Parser for move_syn::kw::Vector
-pub fn move_syn::kw::Vector::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::kw::Vector::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::kw::Vector
-pub fn move_syn::kw::Vector::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::kw::Vector::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub enum move_syn::Ability
 pub move_syn::Ability::Copy(move_syn::kw::Copy)
 pub move_syn::Ability::Drop(move_syn::kw::Drop)
 pub move_syn::Ability::Key(move_syn::kw::Key)
 pub move_syn::Ability::Store(move_syn::kw::Store)
 impl unsynn::Parser for move_syn::Ability
-pub fn move_syn::Ability::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::Ability::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::Ability
-pub fn move_syn::Ability::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::Ability::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub enum move_syn::FieldsKind
 pub move_syn::FieldsKind::Named(move_syn::NamedFields)
 pub move_syn::FieldsKind::Positional(move_syn::PositionalFields)
 impl unsynn::Parser for move_syn::FieldsKind
-pub fn move_syn::FieldsKind::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::FieldsKind::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::FieldsKind
-pub fn move_syn::FieldsKind::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::FieldsKind::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub enum move_syn::File
 pub move_syn::File::Legacy(alloc::vec::Vec<move_syn::Module>)
 pub move_syn::File::ModuleLabel(move_syn::LabeledModule)
 impl move_syn::File
 pub fn move_syn::File::into_modules(self) -> impl core::iter::traits::iterator::Iterator<Item = move_syn::Module>
 impl unsynn::Parser for move_syn::File
-pub fn move_syn::File::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::File::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::File
-pub fn move_syn::File::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::File::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub enum move_syn::FlatImport
 pub move_syn::FlatImport::Item
 pub move_syn::FlatImport::Item::module: proc_macro2::Ident
@@ -323,9 +323,9 @@ pub move_syn::ItemKind::UseFun(move_syn::UseFun)
 impl move_syn::ItemKind
 pub const fn move_syn::ItemKind::is_datatype(&self) -> bool
 impl unsynn::Parser for move_syn::ItemKind
-pub fn move_syn::ItemKind::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::ItemKind::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::ItemKind
-pub fn move_syn::ItemKind::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::ItemKind::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub enum move_syn::ItemPath
 pub move_syn::ItemPath::Full
 pub move_syn::ItemPath::Full::item: proc_macro2::Ident
@@ -339,16 +339,16 @@ pub move_syn::ItemPath::Module::item: proc_macro2::Ident
 pub move_syn::ItemPath::Module::module: proc_macro2::Ident
 pub move_syn::ItemPath::Module::sep: unsynn::operator::names::PathSep
 impl unsynn::Parser for move_syn::ItemPath
-pub fn move_syn::ItemPath::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::ItemPath::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::ItemPath
-pub fn move_syn::ItemPath::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::ItemPath::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub enum move_syn::StructKind
 pub move_syn::StructKind::Braced(move_syn::BracedStruct)
 pub move_syn::StructKind::Tuple(move_syn::TupleStruct)
 impl unsynn::Parser for move_syn::StructKind
-pub fn move_syn::StructKind::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::StructKind::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::StructKind
-pub fn move_syn::StructKind::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::StructKind::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub enum move_syn::Visibility
 pub move_syn::Visibility::Package
 pub move_syn::Visibility::Private
@@ -364,23 +364,23 @@ pub fn move_syn::Attributes::erased_attributes(&self) -> impl core::iter::traits
 pub fn move_syn::Attributes::external_attributes(&self) -> impl core::iter::traits::iterator::Iterator<Item = &dyn unsynn::ToTokens> + '_
 pub fn move_syn::Attributes::is_doc(&self) -> bool
 impl unsynn::Parser for move_syn::Attributes
-pub fn move_syn::Attributes::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::Attributes::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::Attributes
-pub fn move_syn::Attributes::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::Attributes::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::BracedStruct
 pub move_syn::BracedStruct::fields: move_syn::NamedFields
 impl move_syn::BracedStruct
 pub fn move_syn::BracedStruct::fields(&self) -> impl core::iter::traits::iterator::Iterator<Item = &move_syn::NamedField> + core::clone::Clone + '_
 pub fn move_syn::BracedStruct::is_empty(&self) -> bool
 impl unsynn::Parser for move_syn::BracedStruct
-pub fn move_syn::BracedStruct::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::BracedStruct::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::BracedStruct
-pub fn move_syn::BracedStruct::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::BracedStruct::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::Const
 impl unsynn::Parser for move_syn::Const
-pub fn move_syn::Const::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::Const::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::Const
-pub fn move_syn::Const::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::Const::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::Enum
 pub move_syn::Enum::generics: core::option::Option<move_syn::Generics>
 pub move_syn::Enum::ident: proc_macro2::Ident
@@ -388,17 +388,17 @@ impl move_syn::Enum
 pub fn move_syn::Enum::abilities(&self) -> impl core::iter::traits::iterator::Iterator<Item = &move_syn::Ability>
 pub fn move_syn::Enum::variants(&self) -> impl core::iter::traits::iterator::Iterator<Item = &move_syn::EnumVariant>
 impl unsynn::Parser for move_syn::Enum
-pub fn move_syn::Enum::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::Enum::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::Enum
-pub fn move_syn::Enum::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::Enum::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::EnumVariant
 pub move_syn::EnumVariant::attrs: alloc::vec::Vec<move_syn::Attributes>
 pub move_syn::EnumVariant::fields: core::option::Option<move_syn::FieldsKind>
 pub move_syn::EnumVariant::ident: proc_macro2::Ident
 impl unsynn::Parser for move_syn::EnumVariant
-pub fn move_syn::EnumVariant::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::EnumVariant::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::EnumVariant
-pub fn move_syn::EnumVariant::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::EnumVariant::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::Function
 impl move_syn::Function
 pub fn move_syn::Function::arguments(&self) -> impl core::iter::traits::exact_size::ExactSizeIterator<Item = &move_syn::FunctionArg>
@@ -408,67 +408,67 @@ pub const fn move_syn::Function::generics(&self) -> core::option::Option<&move_s
 pub const fn move_syn::Function::ident(&self) -> &proc_macro2::Ident
 pub const fn move_syn::Function::is_entry(&self) -> bool
 impl unsynn::Parser for move_syn::Function
-pub fn move_syn::Function::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::Function::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::Function
-pub fn move_syn::Function::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::Function::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::FunctionArg
 impl move_syn::FunctionArg
 pub const fn move_syn::FunctionArg::ident(&self) -> &proc_macro2::Ident
 pub const fn move_syn::FunctionArg::type_(&self) -> &move_syn::MaybeRefType
 impl unsynn::Parser for move_syn::FunctionArg
-pub fn move_syn::FunctionArg::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::FunctionArg::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::FunctionArg
-pub fn move_syn::FunctionArg::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::FunctionArg::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::Generic
 pub move_syn::Generic::ident: proc_macro2::Ident
 pub move_syn::Generic::phantom: core::option::Option<move_syn::kw::Phantom>
 impl unsynn::Parser for move_syn::Generic
-pub fn move_syn::Generic::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::Generic::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::Generic
-pub fn move_syn::Generic::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::Generic::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::Generics
 impl move_syn::Generics
 pub fn move_syn::Generics::generics(&self) -> impl core::iter::traits::iterator::Iterator<Item = &move_syn::Generic> + '_
 impl unsynn::Parser for move_syn::Generics
-pub fn move_syn::Generics::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::Generics::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::Generics
-pub fn move_syn::Generics::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::Generics::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::Import
 impl move_syn::Import
 pub fn move_syn::Import::flatten(&self) -> impl core::iter::traits::iterator::Iterator<Item = (proc_macro2::Ident, move_syn::FlatImport)> + '_
 impl unsynn::Parser for move_syn::Import
-pub fn move_syn::Import::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::Import::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::Import
-pub fn move_syn::Import::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::Import::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::Item
 pub move_syn::Item::attrs: alloc::vec::Vec<move_syn::Attributes>
 pub move_syn::Item::kind: move_syn::ItemKind
 impl move_syn::Item
 pub const fn move_syn::Item::visibility(&self) -> move_syn::Visibility
 impl unsynn::Parser for move_syn::Item
-pub fn move_syn::Item::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::Item::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::Item
-pub fn move_syn::Item::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::Item::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::LabeledModule
 impl move_syn::LabeledModule
 pub fn move_syn::LabeledModule::into_module(self) -> move_syn::Module
 impl unsynn::Parser for move_syn::LabeledModule
-pub fn move_syn::LabeledModule::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::LabeledModule::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::LabeledModule
-pub fn move_syn::LabeledModule::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::LabeledModule::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::MacroFun
 impl unsynn::Parser for move_syn::MacroFun
-pub fn move_syn::MacroFun::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::MacroFun::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::MacroFun
-pub fn move_syn::MacroFun::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::MacroFun::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::MaybeRefType
 impl move_syn::MaybeRefType
 pub fn move_syn::MaybeRefType::is_ref(&self) -> bool
 pub const fn move_syn::MaybeRefType::type_(&self) -> &move_syn::Type
 impl unsynn::Parser for move_syn::MaybeRefType
-pub fn move_syn::MaybeRefType::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::MaybeRefType::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::MaybeRefType
-pub fn move_syn::MaybeRefType::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::MaybeRefType::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::Module
 pub move_syn::Module::attrs: alloc::vec::Vec<move_syn::Attributes>
 pub move_syn::Module::ident: proc_macro2::Ident
@@ -481,25 +481,25 @@ pub fn move_syn::Module::with_implicit_sui_imports(&mut self) -> &mut Self
 impl move_syn::Module
 pub fn move_syn::Module::fully_qualify_fun_signature_types(&mut self) -> &mut Self
 impl unsynn::Parser for move_syn::Module
-pub fn move_syn::Module::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::Module::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::Module
-pub fn move_syn::Module::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::Module::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::NamedField
 pub move_syn::NamedField::attrs: alloc::vec::Vec<move_syn::Attributes>
 pub move_syn::NamedField::ident: proc_macro2::Ident
 pub move_syn::NamedField::ty: move_syn::Type
 impl unsynn::Parser for move_syn::NamedField
-pub fn move_syn::NamedField::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::NamedField::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::NamedField
-pub fn move_syn::NamedField::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::NamedField::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::NamedFields(_)
 impl move_syn::NamedFields
 pub fn move_syn::NamedFields::fields(&self) -> impl core::iter::traits::iterator::Iterator<Item = &move_syn::NamedField> + core::clone::Clone + '_
 pub fn move_syn::NamedFields::is_empty(&self) -> bool
 impl unsynn::Parser for move_syn::NamedFields
-pub fn move_syn::NamedFields::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::NamedFields::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::NamedFields
-pub fn move_syn::NamedFields::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::NamedFields::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::NativeFun
 impl move_syn::NativeFun
 pub fn move_syn::NativeFun::arguments(&self) -> impl core::iter::traits::exact_size::ExactSizeIterator<Item = &move_syn::FunctionArg>
@@ -508,9 +508,9 @@ impl move_syn::NativeFun
 pub const fn move_syn::NativeFun::generics(&self) -> core::option::Option<&move_syn::Generics>
 pub const fn move_syn::NativeFun::ident(&self) -> &proc_macro2::Ident
 impl unsynn::Parser for move_syn::NativeFun
-pub fn move_syn::NativeFun::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::NativeFun::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::NativeFun
-pub fn move_syn::NativeFun::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::NativeFun::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::PositionalFields(_)
 impl move_syn::PositionalFields
 pub fn move_syn::PositionalFields::fields(&self) -> impl core::iter::traits::iterator::Iterator<Item = &move_syn::UnnamedField> + core::clone::Clone + '_
@@ -519,9 +519,9 @@ pub fn move_syn::PositionalFields::new() -> Self
 impl core::default::Default for move_syn::PositionalFields
 pub fn move_syn::PositionalFields::default() -> Self
 impl unsynn::Parser for move_syn::PositionalFields
-pub fn move_syn::PositionalFields::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::PositionalFields::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::PositionalFields
-pub fn move_syn::PositionalFields::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::PositionalFields::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::Struct
 pub move_syn::Struct::generics: core::option::Option<move_syn::Generics>
 pub move_syn::Struct::ident: proc_macro2::Ident
@@ -529,42 +529,42 @@ pub move_syn::Struct::kind: move_syn::StructKind
 impl move_syn::Struct
 pub fn move_syn::Struct::abilities(&self) -> impl core::iter::traits::iterator::Iterator<Item = &move_syn::Ability>
 impl unsynn::Parser for move_syn::Struct
-pub fn move_syn::Struct::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::Struct::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::Struct
-pub fn move_syn::Struct::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::Struct::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::TupleStruct
 pub move_syn::TupleStruct::fields: move_syn::PositionalFields
 impl move_syn::TupleStruct
 pub fn move_syn::TupleStruct::fields(&self) -> impl core::iter::traits::iterator::Iterator<Item = &move_syn::UnnamedField> + core::clone::Clone + '_
 pub fn move_syn::TupleStruct::is_empty(&self) -> bool
 impl unsynn::Parser for move_syn::TupleStruct
-pub fn move_syn::TupleStruct::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::TupleStruct::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::TupleStruct
-pub fn move_syn::TupleStruct::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::TupleStruct::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::Type
 pub move_syn::Type::path: move_syn::ItemPath
 pub move_syn::Type::type_args: core::option::Option<move_syn::TypeArgs>
 impl unsynn::Parser for move_syn::Type
-pub fn move_syn::Type::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::Type::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::Type
-pub fn move_syn::Type::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::Type::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::TypeArgs
 impl move_syn::TypeArgs
 pub fn move_syn::TypeArgs::types(&self) -> impl core::iter::traits::iterator::Iterator<Item = &move_syn::Type>
 impl unsynn::Parser for move_syn::TypeArgs
-pub fn move_syn::TypeArgs::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::TypeArgs::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::TypeArgs
-pub fn move_syn::TypeArgs::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::TypeArgs::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::UnnamedField
 pub move_syn::UnnamedField::attrs: alloc::vec::Vec<move_syn::Attributes>
 pub move_syn::UnnamedField::ty: move_syn::Type
 impl unsynn::Parser for move_syn::UnnamedField
-pub fn move_syn::UnnamedField::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::UnnamedField::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::UnnamedField
-pub fn move_syn::UnnamedField::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
+pub fn move_syn::UnnamedField::to_tokens(&self, &mut proc_macro2::TokenStream)
 pub struct move_syn::UseFun
 impl unsynn::Parser for move_syn::UseFun
-pub fn move_syn::UseFun::parser(tokens: &mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
+pub fn move_syn::UseFun::parser(&mut unsynn::TokenIter<'_>) -> unsynn::error::Result<Self>
 impl unsynn::ToTokens for move_syn::UseFun
-pub fn move_syn::UseFun::to_tokens(&self, tokens: &mut proc_macro2::TokenStream)
-pub fn move_syn::sanitize_for_tokenizer(content: &str) -> alloc::string::String
+pub fn move_syn::UseFun::to_tokens(&self, &mut proc_macro2::TokenStream)
+pub fn move_syn::sanitize_for_tokenizer(&str) -> alloc::string::String

@@ -17,7 +17,7 @@ pub struct moverox::Otw
 impl moverox::Otw
 pub const fn moverox::Otw::new() -> Self
 impl moverox::Otw
-pub const fn moverox::Otw::type_tag(address: moverox_types::address::Address, module: moverox_types::type_tag::Identifier, name: moverox_types::type_tag::Identifier) -> moverox::OtwTypeTag
+pub const fn moverox::Otw::type_tag(moverox_types::address::Address, moverox_types::type_tag::Identifier, moverox_types::type_tag::Identifier) -> moverox::OtwTypeTag
 impl moverox_traits::MoveDatatype for moverox::Otw
 pub type moverox::Otw::StructTag = moverox::OtwTypeTag
 impl moverox_traits::MoveType for moverox::Otw
@@ -27,19 +27,19 @@ pub moverox::OtwTypeTag::address: moverox_types::address::Address
 pub moverox::OtwTypeTag::module: moverox_types::type_tag::Identifier
 pub moverox::OtwTypeTag::name: moverox_types::type_tag::Identifier
 impl core::fmt::Display for moverox::OtwTypeTag
-pub fn moverox::OtwTypeTag::fmt(&self, f: &mut core::fmt::Formatter<'_>) -> core::fmt::Result
+pub fn moverox::OtwTypeTag::fmt(&self, &mut core::fmt::Formatter<'_>) -> core::fmt::Result
 impl core::str::traits::FromStr for moverox::OtwTypeTag
 pub type moverox::OtwTypeTag::Err = moverox_traits::ParseStructTagError
-pub fn moverox::OtwTypeTag::from_str(s: &str) -> core::result::Result<Self, Self::Err>
+pub fn moverox::OtwTypeTag::from_str(&str) -> core::result::Result<Self, Self::Err>
 impl moverox_traits::MoveDatatypeTag for moverox::OtwTypeTag
 pub fn moverox::OtwTypeTag::address(&self) -> moverox_types::address::Address
-pub fn moverox::OtwTypeTag::from_struct_tag(value: &moverox_types::type_tag::StructTag) -> core::result::Result<Self, moverox_traits::StructTagError>
+pub fn moverox::OtwTypeTag::from_struct_tag(&moverox_types::type_tag::StructTag) -> core::result::Result<Self, moverox_traits::StructTagError>
 pub fn moverox::OtwTypeTag::module(&self) -> &moverox_types::ident_str::IdentStr
 pub fn moverox::OtwTypeTag::name(&self) -> &moverox_types::ident_str::IdentStr
 pub fn moverox::OtwTypeTag::type_params(&self) -> alloc::boxed::Box<[&dyn moverox_traits::MoveTypeTag]>
 impl serde_core::ser::Serialize for moverox::OtwTypeTag
-pub fn moverox::OtwTypeTag::serialize<S>(&self, serializer: S) -> core::result::Result<<S as serde_core::ser::Serializer>::Ok, <S as serde_core::ser::Serializer>::Error> where S: serde_core::ser::Serializer
+pub fn moverox::OtwTypeTag::serialize<S>(&self, S) -> core::result::Result<<S as serde_core::ser::Serializer>::Ok, <S as serde_core::ser::Serializer>::Error> where S: serde_core::ser::Serializer
 impl<'de> serde_core::de::Deserialize<'de> for moverox::OtwTypeTag
-pub fn moverox::OtwTypeTag::deserialize<D>(deserializer: D) -> core::result::Result<Self, <D as serde_core::de::Deserializer>::Error> where D: serde_core::de::Deserializer<'de>
-pub fn moverox::parse_move_datatype<T: moverox_traits::MoveDatatype + for<'de> serde_core::de::Deserialize<'de>>(struct_tag: &moverox_types::type_tag::StructTag, bytes: &[u8]) -> core::result::Result<(<T as moverox_traits::MoveDatatype>::StructTag, T), moverox::FromRawDatatypeError>
-pub fn moverox::parse_move_instance<T: moverox_traits::MoveType + for<'de> serde_core::de::Deserialize<'de>>(type_tag: &moverox_types::type_tag::TypeTag, bytes: &[u8]) -> core::result::Result<(<T as moverox_traits::MoveType>::TypeTag, T), moverox::FromRawInstanceError>
+pub fn moverox::OtwTypeTag::deserialize<D>(D) -> core::result::Result<Self, <D as serde_core::de::Deserializer>::Error> where D: serde_core::de::Deserializer<'de>
+pub fn moverox::parse_move_datatype<T: moverox_traits::MoveDatatype + for<'de> serde_core::de::Deserialize<'de>>(&moverox_types::type_tag::StructTag, &[u8]) -> core::result::Result<(<T as moverox_traits::MoveDatatype>::StructTag, T), moverox::FromRawDatatypeError>
+pub fn moverox::parse_move_instance<T: moverox_traits::MoveType + for<'de> serde_core::de::Deserialize<'de>>(&moverox_types::type_tag::TypeTag, &[u8]) -> core::result::Result<(<T as moverox_traits::MoveType>::TypeTag, T), moverox::FromRawInstanceError>
